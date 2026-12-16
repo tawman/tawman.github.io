@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .bg{fill:#14181f}
+    .title{fill:#ffffff;font-size:34px;font-weight:700}
+    .sub{fill:#9aa7b4;font-size:18px}
+    .axis{stroke:#3a4656;stroke-width:4}
+    .dot{fill:#14181f;stroke-width:4}
+    .old{stroke:#7f8c99}
+    .ai{stroke:#00a4bd}
+    .rig{stroke:#f5a623}
+    .yr{text-anchor:middle;fill:#ffffff;font-size:22px;font-weight:700}
+    .lbl{text-anchor:middle;fill:#cfd8e0;font-size:17px}
+    .tag{font-size:14px;font-weight:700;letter-spacing:1px}
+    .tOld{fill:#7f8c99}.tAi{fill:#00a4bd}.tRig{fill:#f5a623}
+    .foot{fill:#6b7886;font-size:15px}
+  </style>
+  <rect class="bg" width="1200" height="520" rx="18"/>
+  <text class="title" x="60" y="72">From one terminal to a team of agents</text>
+  <text class="sub" x="60" y="104">My path to running an OpenRig</text>
+  <line class="axis" x1="70" y1="270" x2="1130" y2="270"/>
+  <circle class="dot old" cx="110" cy="270" r="14"/>
+  <text class="yr" x="110" y="230">1996</text>
+  <text class="lbl" x="110" y="320">First Linux</text>
+  <text class="lbl" x="110" y="342">install</text>
+  <circle class="dot old" cx="273" cy="270" r="14"/>
+  <text class="yr" x="273" y="230">2011–21</text>
+  <text class="lbl" x="273" y="320">A decade</text>
+  <text class="lbl" x="273" y="342">on macOS</text>
+  <circle class="dot ai" cx="436" cy="270" r="14"/>
+  <text class="yr" x="436" y="230">Fall 2025</text>
+  <text class="lbl" x="436" y="320">Claude Code:</text>
+  <text class="lbl" x="436" y="342">one agent</text>
+  <circle class="dot ai" cx="599" cy="270" r="14"/>
+  <text class="yr" x="599" y="230">Jun 2026</text>
+  <text class="lbl" x="599" y="320">A platform</text>
+  <text class="lbl" x="599" y="342">rebuilt in 3 wks</text>
+  <circle class="dot ai" cx="762" cy="270" r="14"/>
+  <text class="yr" x="762" y="230">Sep 2026</text>
+  <text class="lbl" x="762" y="320">Omarchy as my</text>
+  <text class="lbl" x="762" y="342">daily driver</text>
+  <circle class="dot rig" cx="925" cy="270" r="14"/>
+  <text class="yr" x="925" y="230">Oct 2026</text>
+  <text class="lbl" x="925" y="320">First rig: kernel,</text>
+  <text class="lbl" x="925" y="342">dev, ops, assistant</text>
+  <circle class="dot rig" cx="1088" cy="270" r="14"/>
+  <text class="yr" x="1088" y="230">Today</text>
+  <text class="lbl" x="1088" y="320">Ender + Mazer,</text>
+  <text class="lbl" x="1088" y="342">two dozen+ agents</text>
+  <text class="tag tOld" x="80" y="420">● THE LONG ROAD</text>
+  <text class="tag tAi" x="330" y="420">● ONE AGENT</text>
+  <text class="tag tRig" x="540" y="420">● A TEAM OF AGENTS</text>
+  <text class="foot" x="60" y="480">woodcp.com · OpenRig series, part 1</text>
+</svg>
